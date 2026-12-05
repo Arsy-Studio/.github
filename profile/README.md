@@ -21,8 +21,6 @@ I’m particularly interested in software development, game development, and art
 
 **Languages & Frameworks**
 - JavaScript
-- TypeScript
-- C#
 - GDScript
 - Python
 
