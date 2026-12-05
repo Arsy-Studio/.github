@@ -49,5 +49,5 @@ I'm also building **Arsy Studio**, an independent creative studio where I organi
 ---
 
 <p align="center">
-  Thanks for visiting my profile! 🚀
+  Thanks for visiting my profile! 
 </p>
